@@ -18,6 +18,7 @@
 
 var LISTA = `
 
+# 20/12/2026 | MALASNOTICIAS. | Alvaro Diaz | https://open.spotify.com/track/7giI2ndmt3L5QiMB8v3McO?si=Rtr-GxIwSP-ics301hupTg&utm_source=copy-link
 # 21/12/2026 | Nombre de la canción | Artista | https://open.spotify.com/track/XXXXXXXXXXXXXXXXXXXXXX
 # 22/12/2026 | Otra canción | Otro artista | https://open.spotify.com/track/XXXXXXXXXXXXXXXXXXXXXX
 
